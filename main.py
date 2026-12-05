@@ -252,10 +252,11 @@ def pictogram(kind, x, y, c):
             line(cx, cy, cx + dx, cy + dy, c)
         circle(cx, cy, 8, c)
     elif kind == "jet":
-        tri(x + 10, y + 40, x + 86, y + 48, x + 10, y + 56, c)
-        tri(x + 30, y + 30, x + 52, y + 44, x + 30, y + 46, c)
-        tri(x + 30, y + 66, x + 52, y + 52, x + 30, y + 50, c)
-        line(x + 6, y + 48, x + 14, y + 48, c)
+        tri(x + 8, y + 42, x + 88, y + 48, x + 8, y + 54, c)
+        tri(x + 34, y + 28, x + 56, y + 44, x + 40, y + 46, c)
+        tri(x + 34, y + 68, x + 56, y + 52, x + 40, y + 50, c)
+        tri(x + 8, y + 34, x + 20, y + 42, x + 8, y + 44, c)
+        circle(x + 70, y + 46, 3, PAPER)
         for i in range(5):
             hline(x + 8 + i * 16, y + 78, 10, c)
     elif kind == "mountain":
@@ -325,7 +326,7 @@ def draw_panel(s, px0, py0):
         yy += 17
     yy += 4
     for ln in wrap(body, 330, 1)[:6]:
-        draw_text(px0 + 14, yy, ln, (60, 60, 66), 1)
+        draw_text(px0 + 14, yy, ln, (45, 45, 52), 1)
         yy += 11
 
 
@@ -339,7 +340,7 @@ def main():
     date = "SATURDAY 5 DECEMBER 2026"
     draw_text((W - text_w(date, 2)) // 2, 72, date, (200, 205, 220), 2)
     draw_text((W - text_w("8 STORIES - 6 CONTINENTS - 1 DAY", 1)) // 2,
-              100, "8 STORIES - 6 CONTINENTS - 1 DAY", GOLD, 1)
+              100, "8 STORIES - 6 CONTINENTS - 1 DAY", (240, 196, 90), 1)
     # sub-bar
     sub = "25 KILLED IN KYIV  *  62 DEAD IN PAPUA  *  BITCOIN BELOW $50,000  *  $2.8B AID APPEAL"
     draw_text((W - text_w(sub, 1)) // 2, 132, sub, RED, 1)
